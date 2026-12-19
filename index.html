@@ -111,11 +111,11 @@
     padding: calc(env(safe-area-inset-top, 0px) + 18px) 20px 14px 72px;
     border-bottom: 1px solid var(--border);
   }
-  .sidebar-header .doc-title { font-size: 20px; font-weight: 600; line-height: 1.5; }
-  .sidebar-header .doc-sub { font-size: 16px; color: var(--muted); margin-top: 4px; }
+  .sidebar-header .doc-title { font-size: 19.5px; font-weight: 600; line-height: 1.5; }
+  .sidebar-header .doc-sub { font-size: 15.6px; color: var(--muted); margin-top: 4px; }
   .outline-label {
     padding: 14px 20px 6px;
-    font-size: 15px; font-weight: 600; letter-spacing: .08em;
+    font-size: 14.3px; font-weight: 600; letter-spacing: .08em;
     color: var(--muted); text-transform: uppercase;
   }
   nav.outline {
@@ -128,10 +128,10 @@
     display: block;
     padding: 7px 18px 7px 22px;
     color: #3c4043; text-decoration: none;
-    font-size: 13.5px; line-height: 1.55;
+    font-size: 17.55px; line-height: 1.55;
     border-left: 3px solid transparent;
   }
-  nav.outline a.sub { padding-left: 42px; font-size: 13px; color: var(--muted); }
+  nav.outline a.sub { padding-left: 42px; font-size: 16.9px; color: var(--muted); }
   nav.outline a:hover { background: #f6f4f2; }
   nav.outline a:focus-visible {
     outline: 2px solid var(--accent);
@@ -157,20 +157,26 @@
   }
 
   .doc-head { text-align: center; margin-bottom: 12px; }
-  .doc-head .org { font-size: 19px; font-weight: 600; color: var(--accent-dark); }
-  .doc-head .place { font-size: 15px; color: var(--muted); margin-top: 6px; }
+  .doc-logo {
+    display: block;
+    width: 180px;
+    height: auto;
+    margin: 0 auto 18px;
+  }
+  .doc-head .org { font-size: 24.7px; font-weight: 600; color: var(--accent-dark); }
+  .doc-head .place { font-size: 19.5px; color: var(--muted); margin-top: 6px; }
   .doc-head h1 {
     font-family: 'Noto Sans Devanagari', sans-serif;
-    font-size: 30px; font-weight: 700;
+    font-size: 39px; font-weight: 700;
     margin: 18px 0 6px; color: var(--text);
   }
-  .ornament { text-align: center; color: #c9a227; font-size: 18px; margin: 26px 0; letter-spacing: .4em; }
+  .ornament { text-align: center; color: #c9a227; font-size: 23.4px; margin: 26px 0; letter-spacing: .4em; }
 
   /* Lands the target just below the fixed button and the notch. */
   main [id] { scroll-margin-top: var(--menu-clearance); }
   h2 {
     font-family: 'Noto Sans Devanagari', sans-serif;
-    font-size: 22px; font-weight: 700;
+    font-size: 28.6px; font-weight: 700;
     color: var(--accent-dark);
     border-bottom: 2px solid #f0e2d4;
     padding-bottom: 8px;
@@ -178,27 +184,27 @@
   }
   h3 {
     font-family: 'Noto Sans Devanagari', sans-serif;
-    font-size: 16.5px; font-weight: 600;
+    font-size: 21.45px; font-weight: 600;
     color: #7a3c00;
     margin: 38px 0 14px;
   }
   h3 .tag {
     display: inline-block; vertical-align: middle;
-    font-size: 11px; font-weight: 600;
+    font-size: 14.3px; font-weight: 600;
     background: var(--accent-soft); color: var(--accent-dark);
     border-radius: 10px; padding: 2px 10px; margin-left: 8px;
   }
 
-  .prose { font-size: 17px; line-height: 2.05; text-align: justify; margin: 14px 0; }
-  .verse { text-align: center; font-size: 17.5px; line-height: 2.2; margin: 18px auto; max-width: 640px; }
+  .prose { font-size: 22.1px; line-height: 2.05; text-align: justify; margin: 14px 0; }
+  .verse { text-align: center; font-size: 22.75px; line-height: 2.2; margin: 18px auto; max-width: 640px; }
   .verse.refrain { color: var(--accent-dark); font-weight: 600; }
-  .verse.small { font-size: 16px; color: #444; }
+  .verse.small { font-size: 20.8px; color: #444; }
   .mantra {
-    text-align: center; font-size: 18px; line-height: 2.1;
+    text-align: center; font-size: 23.4px; line-height: 2.1;
     background: #fffaf3; border: 1px solid #f0e2d4; border-radius: 8px;
     padding: 18px 22px; margin: 18px auto; max-width: 640px;
   }
-  .closing { text-align: center; font-size: 18px; font-weight: 600; color: var(--accent-dark); line-height: 2.2; margin-top: 30px; }
+  .closing { text-align: center; font-size: 23.4px; font-weight: 600; color: var(--accent-dark); line-height: 2.2; margin-top: 30px; }
 
   .top-btn {
     position: fixed;
@@ -221,8 +227,9 @@
 
   @media (max-width: 720px) {
     .page { padding: 36px 20px 60px; }
-    .doc-head h1 { font-size: 24px; }
-    h2 { font-size: 19px; }
+    .doc-logo { width: 140px; }
+    .doc-head h1 { font-size: 31.2px; }
+    h2 { font-size: 24.7px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .drawer, .backdrop, .top-btn { transition: none; }
@@ -294,6 +301,7 @@
   <!-- ================= परिचय ================= -->
   <section id="intro">
     <div class="doc-head">
+      <img class="doc-logo" src="logo.png" width="180" height="185" alt="श्री तुळजाभवानी मंदिर देवस्थान">
       <div class="org">॥ श्री तुळजाभवानी मंदिर देवस्थान ॥</div>
       <div class="place">जय भवानी रोड</div>
       <h1>प्रातः व सायं नित्योपचार पूजा</h1>
